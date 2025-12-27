@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn
+python-dotenv
+requests
+google-generativeai
+# Legacy support (optional)
+pymongo
+voyageai
+llama-index
+llama-index-embeddings-fireworks
+llama-index-llms-fireworks
+fireworks
